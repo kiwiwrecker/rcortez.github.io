@@ -1,0 +1,214 @@
+/* 
+Author: Raquel Cortez
+Date: 12/10/25
+File Name: styles.css
+*/
+
+/* CSS Reset */
+body, header, nav, main, footer, img, h1, h2, h3, aside, figure, figcaption {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Style rules for navigation area */
+body {
+    background-color: #e0ffff;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/*Style rules for Navigation area */
+nav {
+    background-color: #f08080;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+    font-size: 1.397em;
+    font-family: Noto Sans, sans-serif;
+    font-weight: bold;
+}
+
+nav li a {
+    display: block;
+    color: #f6eee4;
+    padding: 0.75em 0.95em;
+    text-decoration: none;
+}
+
+nav li a:hover{
+    background-color: #dc143c;
+}
+
+/* Style rules for main content */
+main {
+    padding: 5% 9.5%;
+    font-family: Noto Sans, sans-serif;
+    text-align: center;
+}
+
+main p{
+    font-size: 1.5em;
+    font-family: Noto Sans, sans-serif;
+}
+
+main h1 {
+    font-size: 3em;
+    padding: 3%;
+}
+
+main h2 {
+    padding: 1.74%;
+}
+
+aside {
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+figure {
+    border: 4px solid #DC143C;
+    max-width: 400px;
+    margin: 2% auto;
+}
+
+figcaption {
+    padding: 2%;
+    border-top: 4px solid #DC143C;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-gap: 20px;
+}
+
+/* Style rules for class and Id selectors */
+.action {
+    font-size: 1.75em;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Style rules for footer content */
+footer {
+    text-align: center;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 0.85em;
+    background-color: #f08080;
+    color: #f6eee4;
+    padding: 1% 0;
+}
+
+footer a{
+    color: #f6eee4;
+    text-decoration: none;
+}
+
+.text-with-image img {
+  float: left;         /* Floats the image to the left */
+  margin-right: 15px;  /* Adds space between the image and the text on the right */
+  margin-bottom: 10px; /* Adds space below the image */
+  width: 100px;
+  height: auto;
+}
+
+footer .copyright {
+    font-size: 0.75em;
+    text-align: center;
+    color: #fff;
+    padding: 2% 4%;
+    float: left;
+    width: 100%;
+    background-color: #f08080;
+}
+
+.social {
+    float: right;
+    width: 20%;
+    padding: 2%;
+}
+
+.social img {
+    display: inline-block;
+    padding: 5%;
+}
+
+/* Style Rules for Table */
+table {
+    border: 1px solid #2a1f14;
+    border-collapse: collapse;
+    margin: 0 auto;
+    padding: 2%;
+}
+    
+th, td {
+    border: 1px solid #DC143C;
+    padding: 2%;
+    
+}
+    
+th {
+    background-color: #DC143C;
+    color: #fff;
+    font-size: 1.15em;
+   }
+
+tr:nth-child(even) {
+    background-color:#F08080;
+}
+
+/* Style Rules for Form */
+#form {
+    margin-top: 2%;
+    padding: 2%;
+}
+
+#form h2 {
+    text-align: center;
+}
+
+fieldset, input, select, textarea {
+    margin-bottom: 2%;
+}
+
+fieldset legend {
+    font-weight: bold;
+    font-size: 1.25em;
+}
+
+label {
+    display: block;
+    padding-top: 3%;
+}
+
+form #submit {
+    margin: 0 auto;
+    border: none;
+    display: block;
+    padding: 1%;
+    background-color: #F08080;
+    font-size: 1em;
+    border-radius: 10px;
+}
+    
+.form-grid {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-gap: 20px;
+}
+    
+.btn {
+    grid-column: 1 / span 2;
+}
